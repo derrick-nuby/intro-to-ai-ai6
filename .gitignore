@@ -2,3 +2,7 @@
 .vscode
 .idea
 __pycache__
+
+projects/handwritten_letter_classifier/data/
+.venv/
+env/
